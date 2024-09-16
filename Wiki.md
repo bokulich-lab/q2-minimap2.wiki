@@ -63,8 +63,6 @@ pip install .
 
 ---
 
-
-Copy code
 ## Provided Actions
 
 **q2-pinocchio** offers a suite of actions to process long-read sequencing data:
@@ -96,6 +94,8 @@ Copy code
 
 Below are step-by-step examples demonstrating how to use each action provided by **q2-pinocchio**. Ensure you have downloaded the necessary input datasets [here](https://polybox.ethz.ch/index.php/s/hnRGi1JkxG1nUmK).
 
+***
+
 ### 1. Build Index
 
 **Purpose:** Create a Minimap2 index from your reference sequences.
@@ -110,6 +110,8 @@ qiime pinocchio build-index --i-reference reference.qza --o-index index.qza --ve
 - `--i-reference`: Input reference sequences in QIIME 2 artifact format (`.qza`).
 - `--o-index`: Output Minimap2 index artifact.
 - `--verbose`: Enables detailed logging.
+
+***
 
 ### 2. Minimap2 Search
 **Purpose:** Align query sequences against the reference index to find top hits.
@@ -132,6 +134,8 @@ qiime pinocchio minimap2-search --i-query fasta_reads.qza --i-index index.qza --
 - `--p-maxaccepts`: Maximum number of hits per query.
 - `--p-output-no-hits`: Whether to include queries with no hits.
 - Additional parameters set minimum similarity if needed.
+
+***
 
 ### 3. Filter Reads
 **Purpose:**  Retain reads based on their alignment status (mapped or unmapped).
@@ -160,7 +164,7 @@ qiime pinocchio filter-reads --i-query paired-end-reads.qza --i-index index.qza 
 - `--p-keep`: Specifies whether to keep `mapped` or `unmapped` reads.
 - `--p-min-per-identity`: Sets the minimum identity percentage for filtering.
 
-
+***
 
 ### 4. Extract Reads
 **Purpose:**  Extract specific reads (mapped or unmapped) from your dataset.
@@ -183,7 +187,7 @@ qiime pinocchio extract-reads --i-sequences fasta_reads.qza --i-index index.qza 
 - `--p-extract`: Defines whether to extract `mapped` or `unmapped` reads.
 - `--p-min-per-identity`: Minimum identity threshold for extraction.
 
-
+***
 
 ### 5. Classify Consensus with Minimap2
 **Purpose:** Assign taxonomy to query sequences based on consensus from Minimap2 alignments.
@@ -198,6 +202,8 @@ qiime pinocchio classify-consensus-minimap2 --i-query n1K_initial_reads_SILVA132
 - `--i-reference-taxonomy`: Reference taxonomy in QIIME 2 artifact format.
 - `--p-n-threads`: Number of threads to use for processing.
 - `--output-dir`: Directory to store classification results.
+
+***
 
 ### 6. Trim Sequences
 **Purpose:** Trim sequencing reads based on quality scores or sequence length.
@@ -221,6 +227,10 @@ d. Filter Based on Minimum Sequence Length
 ```shell
 qiime pinocchio trim --i-query single-end-reads.qza --p-min-length 3000 --o-filtered-query filt_len_min.qza --verbose
 ```
+
+
+***
+
 
 ### 7. Generate Statistics
 **Purpose:** Create visualizations summarizing the quality and characteristics of your sequencing data.
