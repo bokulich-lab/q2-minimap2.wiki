@@ -55,6 +55,7 @@ conda activate q2-pinocchio
 ### Step 3: Install the Python Package
 Navigate to the directory containing the `q2-pinocchio` repository and install the package using `pip`:
 ```shell
+
 pip install .
 ```
 
