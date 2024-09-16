@@ -164,6 +164,7 @@ qiime pinocchio filter-reads --i-query paired-end-reads.qza --i-index index.qza 
 
 ### 4. Extract Reads (FeatureData - FASTA)
 **Purpose:**  Extract specific reads (mapped or unmapped) from your dataset.
+
 a. Extract Mapped Reads
 ```shell
 qiime pinocchio extract-reads --i-sequences fasta_reads.qza --i-index index.qza --o-extracted-reads mapped_fasta.qza --verbose
@@ -233,12 +234,15 @@ qiime pinocchio trim --i-query single-end-reads.qza --p-min-length 3000 --o-filt
 ```shell
 qiime pinocchio stats --i-sequences single-end-reads.qza --o-visualization stats.qzv
 ```
+
 **Explanation:**
 - `--i-sequences`: Input sequencing data in QIIME 2 artifact format.
 - `--o-visualization`: Output visualization file in QIIME 2 visualization format (`.qzv`).
+
 **Explanation:**
 - `--i-sequences`: Input sequencing data in QIIME 2 artifact format.
 - `--o-visualization`: Output visualization file in QIIME 2 visualization format (`.qzv`).
+
 **To View the Visualization:**
 ```shell
 qiime tools view stats.qzv
