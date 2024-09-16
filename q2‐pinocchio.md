@@ -11,7 +11,7 @@ Welcome to the **q2-pinocchio** tutorial! This guide will help you install and u
 5. [Workflow Examples](#workflow-examples)
     - [1. Build Index](#1-build-index)
     - [2. Minimap2 Search](#2-minimap2-search)
-    - [3. Filter Reads](#3-filter-reads))
+    - [3. Filter Reads](#3-filter-reads)
     - [4. Extract Reads](#4-extract-reads)
     - [5. Classify Consensus with Minimap2](#5-classify-consensus-minimap2)
     - [6. Trim Sequences](#6-trim)
