@@ -161,6 +161,30 @@ qiime pinocchio filter-reads --i-query paired-end-reads.qza --i-index index.qza 
 - `--p-min-per-identity`: Sets the minimum identity percentage for filtering.
 
 
+
+### 4. Extract Reads
+**Purpose:**  Extract specific reads (mapped or unmapped) from your dataset.
+a. Extract Mapped Reads
+```shell
+qiime pinocchio extract-reads --i-sequences fasta_reads.qza --i-index index.qza --o-extracted-reads mapped_fasta.qza --verbose
+```
+
+b. Extract Unmapped Reads
+```shell
+qiime pinocchio extract-reads --i-sequences fasta_reads.qza --i-index index.qza --p-extract unmapped --o-extracted-reads unmapped_fasta.qza --verbose
+```
+
+c. Extract Mapped Reads with ≥87% Identity
+```shell
+qiime pinocchio extract-reads --i-sequences fasta_reads.qza --i-index index.qza --p-min-per-identity 0.87 --o-extracted-reads mapped_fasta_ido_ver_87.qza --verbose
+```
+
+**Explanation:**
+- `--p-extract`: Defines whether to extract `mapped` or `unmapped` reads.
+- `--p-min-per-identity`: Minimum identity threshold for extraction.
+
+
+
 ### 5. Classify Consensus with Minimap2
 **Purpose:** Assign taxonomy to query sequences based on consensus from Minimap2 alignments.
 
