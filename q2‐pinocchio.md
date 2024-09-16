@@ -134,7 +134,7 @@ qiime pinocchio minimap2-search --i-query fasta_reads.qza --i-index index.qza --
 
 ***
 
-### 3. Filter Reads 
+### 3. Filter Reads (SampleData - FASTQ)
 **Purpose:**  Retain reads based on their alignment status (mapped or unmapped).
 
 a. Keep Mapped Single-End Reads
