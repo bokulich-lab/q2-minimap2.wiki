@@ -24,16 +24,14 @@ Welcome to the **q2-pinocchio** tutorial! This guide will help you install and u
 
 ## Introduction
 
-**q2-pinocchio** is a QIIME 2 plugin tailored for the pairwise alignment of long-read nucleotide sequences. It facilitates quality control, taxonomic classification, and comprehensive analysis of high-throughput sequencing data using tools like Minimap2, Samtools, and NanoPlot. This plugin is especially useful for researchers working with long-read sequencing technologies who require robust alignment and classification workflows.
+**q2-pinocchio** is a QIIME 2 plugin tailored for the pairwise alignment of long-read nucleotide sequences. It facilitates quality control, taxonomic classification, and comprehensive analysis of high-throughput sequencing data using tools like Minimap2, Samtools, Chopper and NanoPlot. This plugin is especially useful for researchers working with long-read sequencing technologies who require robust alignment and classification workflows.
 
 ---
 
 ## Prerequisites
 
 Before you begin, ensure that you have the following:
-
-- **QIIME 2** installed on your system. If not, follow the [QIIME 2 Installation Guide](https://docs.qiime2.org/2024.10/install/native/).
-- **Mamba** installed for managing conda environments. If not, install it by following the [Mamba Installation Instructions](https://mamba.readthedocs.io/en/latest/installation.html).
+- **Mamba** installed for managing conda environments. If not, install it by following the [Mamba Installation Instructions](https://mamba.readthedocs.io/en/latest/installation/mamba-installation.html).
 - **Git** installed to clone repositories (optional, if you're installing from a local clone).
 
 ---
@@ -281,15 +279,16 @@ conda activate q2-pinocchio
 
 4. **Insufficient Resources**: For large datasets, ensure your system has enough memory and processing power. Adjust the `--p-n-threads` parameter as needed.
 
-5. **Seek Help**: If problems persist, consider opening an issue on the [q2-pinocchio GitHub repository](https://github.com/your-repo/q2-pinocchio) or consulting the QIIME 2 community forums.
+5. **Seek Help**: If problems persist, consider opening an issue on the [q2-pinocchio GitHub repository](https://github.com/bokulich-lab/q2-pinocchio) or consulting the QIIME 2 community forums.
 
 ---
 
 ## Additional Resources
-- [q2-pinocchio Repository](https://github.com/your-repo/q2-pinocchio)
-- [QIIME 2 Documentation](https://docs.qiime2.org/)
-- [Minimap2 Documentation](https://github.com/lh3/minimap2)
-- [Samtools Documentation](http://www.htslib.org/doc/)
+- [q2-pinocchio Repository](https://github.com/bokulich-lab/q2-pinocchio)
+- [QIIME 2 Documentation](https://docs.qiime2.org/2024.5/)
+- [Minimap2 Documentation](https://lh3.github.io/minimap2/minimap2.html)
+- [Samtools Documentation](https://www.htslib.org/doc/)
 - [NanoPlot Documentation](https://github.com/wdecoster/NanoPlot)
+- [Chopper Documentation](https://github.com/wdecoster/chopper)
 
 
