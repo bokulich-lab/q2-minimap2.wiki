@@ -111,6 +111,7 @@ qiime pinocchio build-index --i-reference reference.qza --o-index index.qza --ve
 
 ### 2. Minimap2 Search
 **Purpose:** Align query sequences against the reference index to find top hits.
+
 a. Generate Both Hits and No Hits (Primary Mapping Only)
 ```shell
 qiime pinocchio minimap2-search --i-query fasta_reads.qza --i-index index.qza --o-search-results paf.qza --verbose
