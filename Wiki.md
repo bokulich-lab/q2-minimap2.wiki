@@ -228,9 +228,7 @@ d. Filter Based on Minimum Sequence Length
 qiime pinocchio trim --i-query single-end-reads.qza --p-min-length 3000 --o-filtered-query filt_len_min.qza --verbose
 ```
 
-
 ***
-
 
 ### 7. Generate Statistics
 **Purpose:** Create visualizations summarizing the quality and characteristics of your sequencing data.
@@ -251,5 +249,47 @@ qiime tools view stats.qzv
 ```
 
 
+---
+
+## Viewing Results
+
+After executing the actions, you can view the resulting .qza and .qzv files using QIIME 2 tools:
+
+- **QIIME 2 View**: For visualizations (.qzv files), use:
+```shell
+qiime tools view <visualization-file>.qzv
+```
+- **QIIME 2 Artifact Inspection**: To inspect .qza files:
+```shell
+qiime tools peek <artifact-file>.qza
+```
+
+
+---
+
+## Troubleshooting
+If you encounter issues during installation or while running commands:
+
+1. **Environment Activation**: Ensure that the `q2-pinocchio` environment is activated:
+```shell
+conda activate q2-pinocchio
+```
+
+2. **Dependency Conflicts**: Verify that all dependencies are correctly installed. Recreate the environment if necessary.
+
+3. **Command Errors**: Double-check command syntax and parameter values.
+
+4. **Insufficient Resources**: For large datasets, ensure your system has enough memory and processing power. Adjust the `--p-n-threads` parameter as needed.
+
+5. **Seek Help**: If problems persist, consider opening an issue on the [q2-pinocchio GitHub repository](https://github.com/your-repo/q2-pinocchio) or consulting the QIIME 2 community forums.
+
+---
+
+## Additional Resources
+- [q2-pinocchio Repository](https://github.com/your-repo/q2-pinocchio)
+- [QIIME 2 Documentation](https://docs.qiime2.org/)
+- [Minimap2 Documentation](https://github.com/lh3/minimap2)
+- [Samtools Documentation](http://www.htslib.org/doc/)
+- [NanoPlot Documentation](https://github.com/wdecoster/NanoPlot)
 
 
