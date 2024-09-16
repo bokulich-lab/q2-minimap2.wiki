@@ -240,10 +240,6 @@ qiime pinocchio stats --i-sequences single-end-reads.qza --o-visualization stats
 - `--i-sequences`: Input sequencing data in QIIME 2 artifact format.
 - `--o-visualization`: Output visualization file in QIIME 2 visualization format (`.qzv`).
 
-**Explanation:**
-- `--i-sequences`: Input sequencing data in QIIME 2 artifact format.
-- `--o-visualization`: Output visualization file in QIIME 2 visualization format (`.qzv`).
-
 **To View the Visualization:**
 ```shell
 qiime tools view stats.qzv
