@@ -193,7 +193,7 @@ qiime pinocchio extract-reads --i-sequences fasta_reads.qza --i-index index.qza 
 **Command:**
 
 ```shell
-qiime pinocchio classify-consensus-minimap2 --i-query n1K_initial_reads_SILVA132.fna.qza --i-index ccm_index.qza --i-reference-taxonomy raw_taxonomy.qza --p-n-threads 8 --output-dir classification_output --verbose
+qiime pinocchio classify-consensus-minimap2 --i-query classification_input/n1K_initial_reads_SILVA132.fna.qza --i-index classification_input/ccm_index.qza --i-reference-taxonomy classification_input/raw_taxonomy.qza --p-n-threads 8 --output-dir classification_output --verbose
 ```
 
 **Explanation:**
