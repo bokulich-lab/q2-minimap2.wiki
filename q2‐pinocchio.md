@@ -278,7 +278,7 @@ conda activate q2-pinocchio
 
 4. **Insufficient Resources**: For large datasets, ensure your system has enough memory and processing power. Adjust the `--p-n-threads` parameter as needed.
 
-5. **Seek Help**: If problems persist, consider opening an issue on the [q2-pinocchio GitHub repository](https://github.com/bokulich-lab/q2-pinocchio) or consulting the QIIME 2 community forums.
+5. **Seek Help**: If problems persist, consider opening an issue on the [q2-pinocchio GitHub repository](https://github.com/bokulich-lab/q2-pinocchio) or consulting the [QIIME 2 community forum](https://forum.qiime2.org/).
 
 ---
 
