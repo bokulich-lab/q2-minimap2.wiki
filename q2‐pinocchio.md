@@ -11,8 +11,8 @@ Welcome to the **q2-pinocchio** tutorial! This guide will help you install and u
 5. [Workflow Examples](#workflow-examples)
     - [1. Build Index](#1-build-index)
     - [2. Minimap2 Search](#2-minimap2-search)
-    - [3. Filter Reads (SampleData)](#3-filter-reads-(SampleData))
-    - [4. Extract Reads (FeatureData)](#4-extract-reads-(FeatureData))
+    - [3. Filter Reads (SampleData)](#3-filter-reads))
+    - [4. Extract Reads (FeatureData)](#4-extract-reads)
     - [5. Classify Consensus with Minimap2](#5-classify-consensus-minimap2)
     - [6. Trim Sequences](#6-trim)
     - [7. Generate Statistics](#7-generate-statistics)
@@ -134,8 +134,8 @@ qiime pinocchio minimap2-search --i-query fasta_reads.qza --i-index index.qza --
 
 ***
 
-### 3. Filter Reads (SampleData)
-**Purpose:**  Retain reads based on their alignment status (mapped or unmapped).
+### 3. Filter Reads
+**Purpose:**  Retain FASTQ reads based on their alignment status (mapped or unmapped).
 
 a. Keep Mapped Single-End Reads
 ```shell
@@ -163,8 +163,8 @@ qiime pinocchio filter-reads --i-query paired-end-reads.qza --i-index index.qza 
 
 ***
 
-### 4. Extract Reads (FeatureData)
-**Purpose:**  Extract specific reads (mapped or unmapped) from your dataset.
+### 4. Extract Reads
+**Purpose:**  Extract FASTA reads (mapped or unmapped) from your dataset.
 
 a. Extract Mapped Reads
 ```shell
