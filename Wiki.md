@@ -23,8 +23,7 @@ Welcome to the **q2-pinocchio** tutorial! This guide will help you install and u
 ---
 
 ## Introduction
-
-**q2-pinocchio** is a QIIME 2 plugin tailored for the pairwise alignment of long-read nucleotide sequences. It facilitates quality control, taxonomic classification, and comprehensive analysis of high-throughput sequencing data using tools like Minimap2, Samtools, Chopper and NanoPlot. This plugin is especially useful for researchers working with long-read sequencing technologies who require robust alignment and classification workflows.
+**q2-pinocchio** is a QIIME 2 plugin tailored for processing long-read nucleotide sequences, providing tools for various sequence analysis and manipulation tasks. It facilitates quality control, taxonomic classification, and comprehensive analysis of high-throughput sequencing data using tools like Minimap2, Samtools, Chopper and NanoPlot. This plugin is especially useful for researchers working with long-read sequencing technologies who require robust alignment and classification workflows.
 
 ---
 
